@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Иван Радченко — Боты, ИИ и софт для бизнеса</title>
+  <meta name="description" content="Портфолио Ивана Радченко: ИИ-ассистенты для MAX и Telegram, боты записи с оплатой по СБП, генераторы PDF из таблиц, торговые алгоритмы и веб-сервисы. Без кук и внешних трекеров (152-ФЗ).">
+  <meta name="theme-color" content="#0A0B09">
+  <link rel="canonical" href="https://ivanaidev.ru/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Иван Радченко — Боты, ИИ и софт для бизнеса">
+  <meta property="og:description" content="ИИ-ассистенты для MAX и Telegram, боты с оплатой по СБП, генераторы PDF из таблиц и веб-сервисы. Без кук и внешних трекеров (152-ФЗ).">
+  <meta property="og:url" content="https://ivanaidev.ru/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./shared/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./shared/fonts.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="grain-layer" aria-hidden="true"></div>
+  <a class="skip-link" href="#systems">Перейти к проектам</a>
+
+  <!-- Scroll-Morphed Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#hero" aria-label="Наверх — Иван Радченко">
+        <span class="brand-avatar-wrap">
+          <img class="brand-avatar" id="header-avatar" src="./shared/media/ivan-portrait.webp" alt="Иван Радченко" width="34" height="34" loading="eager" decoding="sync">
+        </span>
+        <span class="brand-name-wrap">
+          <span class="brand-name" id="header-name">Иван Радченко</span>
+          <svg class="brand-star spin-slow" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true">
+            <path d="M12 1l2.4 7.6L22 12l-7.6 3.4L12 23l-2.4-7.6L2 12l7.6-3.4L12 1z" fill="currentColor"/>
+          </svg>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="#systems">Проекты</a>
+        <a class="nav-link" href="#archive">Ещё работы</a>
+        <a class="nav-link" href="#approach">Подход</a>
+        <a class="nav-link" href="#formats">Цены</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-quick-links" aria-label="Быстрые контакты">
+          <a class="header-quick-link" id="header-max-link" href="#brief" target="_blank" rel="noopener noreferrer" aria-label="Написать в MAX">MAX</a>
+          <span class="header-quick-sep" aria-hidden="true">·</span>
+          <a class="header-quick-link" id="header-tg-link" href="#brief" target="_blank" rel="noopener noreferrer" aria-label="Написать в Telegram">TG</a>
+        </div>
+        <a class="btn-lime btn-header" href="#brief" data-magnetic>
+          <span>Обсудить</span>
+          <span class="btn-arrow" aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true" data-lenis-prevent>
+      <div class="container mobile-nav-inner">
+        <a class="mobile-nav-link" href="#systems">
+          <span>Проекты</span>
+          <span class="mobile-nav-meta">01–04</span>
+        </a>
+        <a class="mobile-nav-link" href="#archive">
+          <span>Ещё работы</span>
+          <span class="mobile-nav-meta">05–09</span>
+        </a>
+        <a class="mobile-nav-link" href="#approach">
+          <span>Подход</span>
+        </a>
+        <a class="mobile-nav-link" href="#formats">
+          <span>Цены</span>
+          <span class="mobile-nav-meta">от 25 000 ₽</span>
+        </a>
+        <div class="mobile-nav-footer">
+          <a class="btn-lime btn-lg btn-block" href="#brief">
+            <span>Оценить задачу</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <div class="mobile-nav-contacts" id="mobile-nav-contacts"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-rail" aria-hidden="true">
+      <div class="scroll-rail-fill" id="scroll-progress"></div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Band 1: Monumental Dark Hero (#0A0B09) -->
+    <section class="hero" id="hero" data-guide-section="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-status-line">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span id="hero-status-text">Открыт к проектам</span>
+            <span class="sep-dot" aria-hidden="true"></span>
+            <span id="hero-eyebrow-city">Москва · удалённо по РФ и миру</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-line">
+              <span>Боты, ИИ</span>
+              <svg class="hero-burst spin-slow" viewBox="0 0 64 64" width="46" height="46" aria-hidden="true">
+                <g fill="currentColor">
+                  <path d="M32 2l5.2 21.5L57 11 42.5 29.8 62 32l-19.5 5.2L53 53 34.2 42.5 32 62l-5.2-19.5L7 53l14.5-18.8L2 32l19.5-5.2L11 11l18.8 14.5L32 2z"/>
+                </g>
+              </svg>
+            </span>
+            <span class="hero-line">и софт</span>
+            <span class="hero-line hero-line-lime">для бизнеса.</span>
+          </h1>
+
+          <p class="hero-lead" id="hero-lead">
+            Материализую сложные идеи и алгоритмы в понятные рабочие инструменты — без лишних серверов и затяжных согласований.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn-lime btn-lg" href="#brief" data-magnetic>
+              <span>Оценить задачу</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="hero-secondary-link" href="#systems">
+              <span>Смотреть проекты</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+
+            <a class="ring-badge" href="#systems" aria-label="9 проектов 2026 года — перейти к разборам">
+              <svg viewBox="0 0 120 120" width="104" height="104" aria-hidden="true">
+                <defs>
+                  <path id="hero-badge-circle" d="M 60,18 A 42,42 0 1,1 59.99,18 Z"/>
+                </defs>
+                <circle class="ring-badge-outer" cx="60" cy="60" r="57"/>
+                <circle class="ring-badge-inner" cx="60" cy="60" r="27"/>
+                <g id="hero-ring-rot">
+                  <text class="ring-badge-text">
+                    <textPath href="#hero-badge-circle" startOffset="0%" textLength="254" lengthAdjust="spacing">9 ПРОЕКТОВ · БОТЫ И ИИ · МОСКВА · 2026 · </textPath>
+                  </text>
+                </g>
+                <g class="ring-badge-arrow">
+                  <path d="M60 47v24M51 63l9 9 9-9" fill="none" stroke="#C7FF3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div class="hero-meta-cell">
+              <span class="hero-meta-val">9 проектов</span>
+              <span class="hero-meta-lbl">запущено в 2026</span>
+            </div>
+            <div class="hero-meta-cell">
+              <span class="hero-meta-val">НПД</span>
+              <span class="hero-meta-lbl">договор и чек</span>
+            </div>
+            <div class="hero-meta-cell">
+              <span class="hero-meta-val" id="hero-meta-response">~2 часа</span>
+              <span class="hero-meta-lbl">личный ответ, без посредников</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-portrait-col">
+          <div class="portrait-viewport">
+            <div class="portrait-parallax" id="hero-portrait-wrap">
+              <img id="hero-portrait" src="./shared/media/ivan-portrait.webp" alt="Иван Радченко — архитектор ИИ-решений и цифровых систем" width="840" height="1050" loading="eager" decoding="sync">
+            </div>
+            <div class="portrait-shade" aria-hidden="true"></div>
+            <figcaption class="portrait-caption">
+              <span class="portrait-caption-line" id="portrait-caption">ИИ-ассистенты · Боты с СБП · Автоматизация · Веб</span>
+            </figcaption>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Curved Sinusoidal SVG Wave Marquee (#10110F) -->
+    <div class="wave-marquee-band" id="wave-marquee" aria-hidden="true">
+      <span class="sr-only">Направления: ИИ-ассистент в MAX и Telegram, запись и оплата по СБП, генерация PDF из таблиц, связка с CRM, веб-сервисы</span>
+      <svg class="wave-svg wave-svg-desktop" id="wave-svg-desktop" viewBox="0 0 1440 168" fill="none">
+        <defs>
+          <path id="wave-path-desktop" d="M -220,96 C 110,46 330,132 660,86 C 990,42 1230,132 1680,82"/>
+        </defs>
+        <path d="M -220,96 C 110,46 330,132 660,86 C 990,42 1230,132 1680,82" stroke="rgba(199,255,62,0.16)" stroke-width="1"/>
+        <text class="wave-text wave-text-desktop" dy="-8">
+          <textPath id="wave-textpath-desktop" href="#wave-path-desktop" startOffset="0"></textPath>
+        </text>
+      </svg>
+
+      <svg class="wave-svg wave-svg-mobile" id="wave-svg-mobile" viewBox="0 0 600 120" fill="none">
+        <defs>
+          <path id="wave-path-mobile" d="M -120,68 C 50,36 190,94 350,62 C 510,32 640,92 760,60"/>
+        </defs>
+        <path d="M -120,68 C 50,36 190,94 350,62 C 510,32 640,92 760,60" stroke="rgba(199,255,62,0.18)" stroke-width="1"/>
+        <text class="wave-text wave-text-mobile" dy="-6">
+          <textPath id="wave-textpath-mobile" href="#wave-path-mobile" startOffset="0"></textPath>
+        </text>
+      </svg>
+    </div>
+
+    <!-- Band 2: FULL-BLEED #C7FF3E LIME MANIFESTO TAKEOVER -->
+    <section class="lime-takeover" id="manifesto" data-guide-section="hero">
+      <div class="container lime-takeover-inner">
+        <div class="takeover-eyebrow">
+          <span class="takeover-index">01 / Принцип</span>
+          <span class="takeover-italic">Сначала смысл — потом код</span>
+          <svg class="takeover-mark spin-slow" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M12 1l2.8 8.2L23 12l-8.2 2.8L12 23l-2.8-8.2L1 12l8.2-2.8L12 1z" fill="currentColor"/>
+          </svg>
+        </div>
+
+        <h2 class="takeover-headline" id="manifesto-headline">
+          Делаю рабочие инструменты, которые экономят время команды и не ломаются после сдачи.
+        </h2>
+
+        <div class="takeover-subrow">
+          <p class="takeover-lead" id="manifesto-lead">
+            Бот принимает ночные заявки по вашему прайсу, оплата по СБП не двоится при сбое банка, а код и доступы сразу лежат у вас.
+          </p>
+          <a class="takeover-cta" href="#systems">
+            <span>К главным проектам</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 3: Flagships Showcase (#10110F) -->
+    <section class="flagships-section" id="systems">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-eyebrow">02 / Главные проекты</span>
+            <h2 class="section-title">Четыре флагмана 2026</h2>
+          </div>
+          <div class="section-head-right">
+            <span class="section-count">01 — 04 / 09</span>
+            <p class="section-note">Экраны из рабочих систем и схем архитектуры. Названия закрытых клиентов скрыты по договорённости.</p>
+          </div>
+        </div>
+
+        <div class="flagships-list" id="flagships-list"></div>
+      </div>
+    </section>
+
+    <!-- Band 4: FULL-BLEED #C7FF3E Kinetic Skills Ribbon -->
+    <section class="skills-ribbon" id="skills-ribbon" aria-label="Ключевые направления">
+      <div class="skills-track" id="skills-track"></div>
+    </section>
+
+    <!-- Band 5: Second-Tier Archive (#0A0B09) with quickTo cursor preview -->
+    <section class="archive-section" id="archive" data-guide-section="archive">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-eyebrow">03 / Ещё работы</span>
+            <h2 class="section-title">Пять проектов из практики</h2>
+          </div>
+          <div class="section-head-right">
+            <span class="section-count">05 — 09 / 09</span>
+            <p class="section-note">От личной системы памяти и аварийного сканера сайтов до архитектурного бюро и промо-интерактива.</p>
+          </div>
+        </div>
+
+        <div class="archive-ledger" id="archive-list"></div>
+      </div>
+
+      <!-- Physics-damped floating preview (desktop pointer hover only) -->
+      <div class="archive-preview" id="archive-preview" aria-hidden="true">
+        <img id="archive-preview-img" src="./shared/media/archeage-blueprint.webp" alt="" width="720" height="450" loading="eager" decoding="sync">
+        <div class="archive-preview-bar">
+          <span id="archive-preview-caption">«Штаб» · Личный кабинет и ИИ-память</span>
+          <span class="archive-preview-arrow">↗</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 6: Approach Split + Typographic Rules + Editorial Quote Stage (#10110F) -->
+    <section class="approach-section" id="approach" data-guide-section="approach">
+      <div class="container">
+        <div class="approach-head">
+          <span class="section-eyebrow">04 / Подход</span>
+          <h2 class="section-title" id="approach-title">
+            Сначала считаю риски, <span class="serif-accent">потом пишу код</span>
+          </h2>
+        </div>
+
+        <div class="approach-split">
+          <div class="approach-story">
+            <figure class="workspace-frame">
+              <div class="workspace-parallax" id="workspace-parallax">
+                <img id="workspace-img" src="./shared/media/workspace-a.webp" alt="Рабочее место Ивана Радченко в Москве со схемой архитектуры" width="1376" height="768" loading="eager" decoding="sync">
+              </div>
+              <figcaption class="workspace-caption" id="workspace-caption">Москва · разбираю схему и слабые места до старта разработки</figcaption>
+            </figure>
+
+            <p class="approach-line" id="approach-line"></p>
+          </div>
+
+          <aside class="char-panel" aria-label="Правила работы">
+            <div class="char-panel-head">
+              <div>
+                <h3 class="char-title" id="char-title">Правила работы</h3>
+                <p class="char-sub" id="char-subtitle"></p>
+              </div>
+              <span class="char-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16">
+                  <path d="M12 1l2.8 8.2L23 12l-8.2 2.8L12 23l-2.8-8.2L1 12l8.2-2.8L12 1z" fill="currentColor"/>
+                </svg>
+              </span>
+            </div>
+            <div class="char-stats" id="char-stats"></div>
+          </aside>
+        </div>
+
+        <div class="bio-chronology" id="bio-chronology" aria-label="Опыт и обучение"></div>
+
+        <div class="reviews-strip" id="reviews-strip" aria-label="Отзывы клиентов"></div>
+      </div>
+    </section>
+
+    <!-- Band 7: Calm Formats Ledger (#0A0B09) -->
+    <section class="formats-section" id="formats" data-guide-section="approach">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <span class="section-eyebrow">05 / Цены и сроки</span>
+            <h2 class="section-title">Цены и сроки</h2>
+          </div>
+          <div class="section-head-right">
+            <p class="formats-terms-line">НПД, договор и чек · оплата по этапам 50/50 · гарантия 30 дней</p>
+          </div>
+        </div>
+
+        <div class="formats-ledger" id="formats-list"></div>
+      </div>
+    </section>
+
+    <!-- Band 8: Inquiry Studio "Шаг 1 из 4" (#0B0C0A) -->
+    <section class="brief-section" id="brief" data-guide-section="brief">
+      <div class="container">
+        <div class="brief-top-bar">
+          <span class="section-eyebrow">06 / Заявка</span>
+          <span class="wizard-step-label" id="wizard-step-label">Шаг 1 из 4</span>
+        </div>
+
+        <div class="wizard-progress" id="wizard-progress" role="tablist" aria-label="Шаги брифа"></div>
+
+        <div class="brief-layout">
+          <div class="wizard-stage">
+            <h2 class="wizard-heading" id="wizard-heading">С чем нужно помочь?</h2>
+            <p class="wizard-sub" id="wizard-sub" hidden></p>
+
+            <div class="wizard-body" id="wizard-body"></div>
+
+            <div class="wizard-nav">
+              <button type="button" class="wizard-back-btn" id="wizard-back" disabled>
+                <span aria-hidden="true">←</span>
+                <span>Назад</span>
+              </button>
+              <button type="button" class="btn-lime btn-lg" id="wizard-next">
+                <span>Дальше</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+
+          <aside class="direct-contacts-col" aria-label="Прямые контакты">
+            <div class="direct-head">
+              <h3 class="direct-title">Или напишите напрямую</h3>
+              <p class="direct-note">Отвечаю лично за пару часов.</p>
+            </div>
+            <div class="direct-contacts" id="direct-contacts"></div>
+            <p class="direct-privacy">Бриф собирает готовый текст прямо в браузере — данные никуда не передаются.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Colossal Footer (#0A0B09) -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <p class="footer-eyebrow">Написать на почту</p>
+
+      <button type="button" class="footer-email-btn" id="copy-email-btn" aria-label="Скопировать hi@ivanaidev.ru">
+        <span class="footer-email-row">
+          <span class="footer-email-text" id="footer-email-text">hi<span class="email-at" aria-hidden="true">@</span>ivanaidev.ru</span>
+        </span>
+        <span class="footer-copy-badge" id="footer-copy-badge">Копировать</span>
+      </button>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">© 2026–2027 Иван Радченко · ivanaidev.ru</div>
+        <nav class="footer-nav" aria-label="Навигация в подвале">
+          <a href="#systems">Проекты</a>
+          <a href="#archive">Ещё работы</a>
+          <a href="#approach">Подход</a>
+          <a href="#formats">Цены</a>
+          <a href="#brief">Заявка</a>
+        </nav>
+        <div class="footer-legal">Без кук и сбора данных (152-ФЗ)</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal (Full Multi-Image Gallery) -->
+  <div class="case-modal" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog" data-lenis-prevent>
+      <div class="modal-topbar">
+        <div class="modal-meta" id="modal-meta">01 · Свой сервис · 2026</div>
+        <div class="modal-topbar-actions">
+          <a class="modal-top-live" id="modal-live-top" href="#systems" target="_blank" rel="noopener noreferrer" hidden>Открыть сайт ↗</a>
+          <button type="button" class="modal-close" id="modal-close" aria-label="Закрыть разбор">
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-scroll" data-lenis-prevent>
+        <div class="modal-gallery">
+          <div class="modal-stage" id="modal-stage">
+            <img id="modal-stage-img" src="./shared/media/zamenii-hero.webp" alt="Скриншот проекта" width="1440" height="900" loading="eager" decoding="sync">
+            <button type="button" class="modal-arrow modal-arrow-prev" id="modal-prev" aria-label="Предыдущий кадр">←</button>
+            <button type="button" class="modal-arrow modal-arrow-next" id="modal-next" aria-label="Следующий кадр">→</button>
+            <span class="modal-counter" id="modal-counter">1 / 5</span>
+          </div>
+          <p class="modal-caption" id="modal-caption"></p>
+          <div class="modal-thumbs" id="modal-thumbs"></div>
+        </div>
+
+        <div class="modal-content">
+          <div class="modal-content-main">
+            <h2 class="modal-title" id="modal-title"></h2>
+            <p class="modal-human-value" id="modal-human-value"></p>
+            <p class="modal-summary" id="modal-summary"></p>
+
+            <div class="modal-metrics" id="modal-metrics"></div>
+
+            <div class="modal-decisions-block" id="modal-decisions-block">
+              <h3 class="modal-subhead">Принятые решения</h3>
+              <div class="modal-decisions" id="modal-decisions"></div>
+            </div>
+
+            <div class="modal-details-block">
+              <h3 class="modal-subhead">Факты и детали</h3>
+              <ul class="modal-details" id="modal-details"></ul>
+            </div>
+          </div>
+
+          <aside class="modal-content-side">
+            <div class="modal-side-group">
+              <span class="modal-side-label">Роль</span>
+              <p class="modal-side-val" id="modal-role"></p>
+            </div>
+            <div class="modal-side-group">
+              <span class="modal-side-label">Инструменты</span>
+              <p class="modal-stack-line" id="modal-stack"></p>
+            </div>
+            <div class="modal-side-actions">
+              <button type="button" class="btn-lime btn-block" id="modal-discuss-btn">
+                <span>Обсудить похожую систему</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <a class="modal-bottom-live" id="modal-live-bottom" href="#systems" target="_blank" rel="noopener noreferrer" hidden>Открыть сайт ↗</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Compact «Гид-Иван» Pill -->
+  <div class="guide-widget is-hero-hidden" id="guide-widget">
+    <div class="guide-card" id="guide-card" role="region" aria-label="Комментарий Ивана" data-lenis-prevent hidden>
+      <div class="guide-card-head">
+        <div class="guide-card-author">
+          <img id="guide-card-avatar" src="./shared/media/ivan-portrait.webp" alt="Иван Радченко" width="32" height="32" loading="eager" decoding="sync">
+          <div>
+            <span class="guide-card-label">Гид-Иван</span>
+            <h3 class="guide-card-title" id="guide-card-title">Привет, это Иван</h3>
+          </div>
+        </div>
+        <button type="button" class="guide-close" id="guide-close" aria-label="Свернуть гид">×</button>
+      </div>
+      <p class="guide-card-quote" id="guide-card-quote"></p>
+      <div class="guide-chips" id="guide-chips" aria-label="Частые вопросы"></div>
+      <div class="guide-card-footer">
+        <div class="guide-audio-slot">
+          <button type="button" class="guide-audio-btn" id="guide-audio-btn" aria-label="Слушать комментарий" hidden>
+            <svg class="guide-audio-icon-play" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true">
+              <path d="M7 5l11 7-11 7V5z" fill="currentColor"/>
+            </svg>
+            <svg class="guide-audio-icon-pause" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" hidden>
+              <rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor"/>
+              <rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor"/>
+            </svg>
+            <span id="guide-audio-label">Слушать</span>
+          </button>
+          <span class="guide-footer-note" id="guide-footer-note">Заметки по разделам</span>
+        </div>
+        <div class="guide-nav-btns">
+          <span class="guide-idx" id="guide-card-index">1/8</span>
+          <button type="button" class="guide-step-btn" id="guide-prev" aria-label="Предыдущая заметка">←</button>
+          <button type="button" class="guide-step-btn" id="guide-next" aria-label="Следующая заметка">→</button>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" class="guide-pill" id="guide-toggle" aria-expanded="false" aria-controls="guide-card" aria-label="Открыть комментарий Гид-Иван">
+      <span class="guide-pill-avatar">
+        <img id="guide-avatar" src="./shared/media/ivan-portrait.webp" alt="" width="36" height="36" loading="eager" decoding="sync">
+        <span class="guide-pill-dot" aria-hidden="true"></span>
+      </span>
+      <span class="guide-pill-text">
+        <span class="guide-pill-name">Гид-Иван</span>
+        <span class="guide-pill-title" id="guide-title-pill">Привет, это Иван</span>
+      </span>
+      <span class="guide-bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Strict Classic Script Loading Order -->
+  <script src="./shared/vendor/lenis.min.js"></script>
+  <script src="./shared/vendor/gsap.min.js"></script>
+  <script src="./shared/vendor/ScrollTrigger.min.js"></script>
+  <script src="./shared/data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
